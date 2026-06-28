@@ -76,21 +76,6 @@ README.md                 — This file
 
 ---
 
-## Requirements
-
-```
-pip install langchain-ollama langgraph rich
-```
-
-Ollama must be running locally with the `qwen2.5:3b` model:
-
-```
-ollama pull qwen2.5:3b
-ollama serve
-```
-
----
-
 ## How to Run
 
 1. Place all files in the same folder
