@@ -1,0 +1,22 @@
+FAQ DOCUMENT — ABC Technologies
+
+Q: How do I change my profile details?
+A: Go to My Account > Profile > Edit and click Save.
+
+Q: How do I activate my account?
+A: Check your email for the activation link sent at signup.
+
+Q: How do I reset my password?
+A: Click "Forgot Password" on the login page and follow the link sent to your email.
+
+Q: How do I download my invoice?
+A: Go to Billing > Invoice History and click Download PDF.
+
+Q: Can I upgrade my plan mid-cycle?
+A: Yes, upgrades are prorated and take effect immediately.
+
+Q: How do I request a refund?
+A: Go to Billing > Refund Request. Requests require supervisor approval.
+
+Q: Who do I contact for urgent issues?
+A: Use the Priority Support option in the Help menu.

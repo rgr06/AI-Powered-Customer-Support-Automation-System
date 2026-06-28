@@ -1,0 +1,17 @@
+PRICING GUIDE — ABC Technologies
+
+1. PLANS
+   - Basic Plan       : ₹1199/month — up to 5 users, core features.
+   - Professional Plan: ₹2499/month — up to 20 users, advanced analytics.
+   - Enterprise Plan  : ₹4999/month — unlimited users, dedicated support.
+
+2. BILLING
+   - Annual billing gives a 20% discount on all plans.
+   - Invoices available under Billing > Invoice History.
+
+3. FREE TRIAL
+   - 14-day free trial available for all plans, no credit card required.
+
+4. UPGRADES / DOWNGRADES
+   - Upgrades are prorated and take effect immediately.
+   - Downgrades take effect at the start of the next billing cycle.

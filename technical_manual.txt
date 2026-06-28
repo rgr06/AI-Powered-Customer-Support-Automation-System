@@ -1,0 +1,23 @@
+TECHNICAL MANUAL — ABC Technologies
+
+1. LOGIN ISSUES
+   - Click "Forgot Password" on the login page and follow the reset link.
+   - Clear browser cache and cookies, then retry.
+   - Try accessing the portal in an incognito/private browser window.
+
+2. PASSWORD RESET
+   - Go to Settings > Security > Reset Password.
+   - Password must be at least 8 characters with one uppercase and one number.
+
+3. APPLICATION CRASHES
+   - File upload crashes: ensure file is below 50 MB and in PDF/DOCX/XLSX format.
+   - Update your browser to the latest version and retry.
+   - Note any error code shown and contact Technical Support if issue persists.
+
+4. INSTALLATION ISSUES
+   - Uninstall existing version, restart system, then reinstall from portal.abctech.com.
+   - Run installer as Administrator (Windows) or with sudo (Linux/Mac).
+
+5. CONFIGURATION ISSUES
+   - Go to Settings > Integrations > API Config to verify your API key.
+   - Regenerate API keys from the Developer Settings panel if needed.
